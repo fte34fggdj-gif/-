@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مكتبة الفيديو - مراجعات الأمل في مادة العلوم</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>مراجعات الأمل في مادة العلوم</h1>
+                </div>
+                <nav class="nav">
+                    <ul>
+                        <li><a href="index.html" class="nav-link">الرئيسية</a></li>
+                        <li><a href="library.html" class="nav-link active">مكتبة الفيديو</a></li>
+                        <li><a href="index.html#about" class="nav-link">عن المدرسة</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main style="padding-top: 100px;">
+        <div class="container">
+            <!-- Category Filter -->
+            <section class="category-filter">
+                <h2 class="section-title">تصفية حسب النوع</h2>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-category="all">الكل</button>
+                    <button class="filter-btn" data-category="lessons">الدروس العلمية</button>
+                    <button class="filter-btn" data-category="reviews">المراجعات النهائية</button>
+                    <button class="filter-btn" data-category="experiments">التجارب العملية</button>
+                </div>
+            </section>
+
+            <!-- Video Player Section -->
+            <section id="videoPlayer" class="video-player-section" style="display: none;">
+                <div class="video-player">
+                    <video id="mainVideo" controls>
+                        <source src="" type="video/mp4">
+                        متصفحك لا يدعم تشغيل الفيديو.
+                    </video>
+                </div>
+                <div class="video-details">
+                    <h2 id="videoTitle"></h2>
+                    <p id="videoDescription"></p>
+                    <div class="video-meta-info">
+                        <span id="videoCategory"></span>
+                        <span id="videoDuration"></span>
+                        <span id="videoSize"></span>
+                    </div>
+                </div>
+                <button class="btn btn-secondary" onclick="closeVideoPlayer()">عودة للمكتبة</button>
+            </section>
+
+            <!-- Videos Grid -->
+            <section id="videosLibrary" class="videos-library">
+                <h2 class="section-title">مكتبة الفيديوهات</h2>
+                <div class="videos-grid" id="videosGrid">
+                    <!-- Videos will be loaded here dynamically -->
+                </div>
+                <div class="loading" id="loadingSpinner" style="display: none;">
+                    <div class="spinner"></div>
+                </div>
+                <div class="no-videos" id="noVideos" style="display: none;">
+                    <p>لا توجد فيديوهات متاحة حالياً. سيتم إضافة الفيديوهات قريباً.</p>
+                </div>
+            </section>
+
+            <!-- Search Section -->
+            <section class="search-section">
+                <div class="search-container">
+                    <input type="text" id="searchInput" placeholder="ابحث عن فيديو..." class="search-input">
+                    <button class="search-btn" onclick="searchVideos()">بحث</button>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>مراجعات الأمل في مادة العلوم</h3>
+                    <p>منصة تعليمية متخصصة في مادة العلوم</p>
+                </div>
+                <div class="footer-developer">
+                    <p>Developed by Omar Saeed</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/video-scanner.js"></script>
+    <script src="js/library.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+This folder contains sample video structure.
+Place your actual video files in the following folders:
+
+- lessons/     - For science lessons and tutorials
+- reviews/     - For exam reviews and summaries  
+- experiments/ - For practical experiments and demonstrations
+
+Supported formats: MP4, WebM, OGG, AVI, MOV, WMV, FLV
+
+Example file names:
+- intro_biology.mp4
+- digestive_system.mp4
+- chapter1_review.mp4
+- chemical_reaction.mp4
+- plant_growth.mp4
+
+The website will automatically detect and display videos placed in these folders.
